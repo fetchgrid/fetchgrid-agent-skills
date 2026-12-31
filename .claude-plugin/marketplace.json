@@ -1,0 +1,19 @@
+{
+  "name": "fetchgrid-agent-skills",
+  "owner": {
+    "name": "FetchGrid",
+    "url": "https://api.fetchgrid.cc"
+  },
+  "metadata": {
+    "description": "Social media, LinkedIn B2B & Meta Ad Library research workflows for AI agents \u2014 outlier Reels save-rate finder, creator country vetting, EU DSA ad reach teardowns, hiring-intent GTM, and comment VOC mining.",
+    "version": "1.0.0",
+    "repository": "https://github.com/fetchgrid/fetchgrid-agent-skills"
+  },
+  "plugins": [
+    {
+      "name": "fetchgrid-agent-skills",
+      "description": "8 end-to-end social, creator, B2B LinkedIn & Meta Ad Library research workflows powered by FetchGrid & SocialGrid API.",
+      "source": "./"
+    }
+  ]
+}

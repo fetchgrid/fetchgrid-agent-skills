@@ -1,0 +1,13 @@
+{
+  "name": "fetchgrid-agent-skills",
+  "description": "8 social media, LinkedIn B2B & Meta Ad Library research skills for Claude Code, Codex, Cursor, and OpenClaw",
+  "version": "1.0.0",
+  "author": {
+    "name": "FetchGrid Team",
+    "email": "social@fetchgrid.cc"
+  },
+  "homepage": "https://api.fetchgrid.cc",
+  "repository": "https://github.com/fetchgrid/fetchgrid-agent-skills",
+  "license": "MIT",
+  "skills": "./skills"
+}
